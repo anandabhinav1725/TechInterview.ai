@@ -1,0 +1,8 @@
+{
+  "name": "TechInterview.ai",
+  "description": "An AI-powered technical interviewer that conducts real-time voice and video interviews for IT roles using Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
